@@ -10,12 +10,12 @@ require (
 	github.com/hexops/autogold/v2 v2.3.1
 	github.com/pgavlin/goldmark v1.1.33-0.20200616210433-b5eb04559386
 	github.com/pkg/errors v0.9.1
-	github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.121.1
-	github.com/pulumi/pulumi-hcl v0.20.6
-	github.com/pulumi/pulumi-java v1.40.6
-	github.com/pulumi/pulumi-yaml v1.40.0
-	github.com/pulumi/pulumi/pkg/v3 v3.280.0
-	github.com/pulumi/pulumi/sdk/v3 v3.280.0
+	github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.122.1
+	github.com/pulumi/pulumi-hcl v0.21.1
+	github.com/pulumi/pulumi-java v1.41.0
+	github.com/pulumi/pulumi-yaml v1.41.1
+	github.com/pulumi/pulumi/pkg/v3 v3.282.0
+	github.com/pulumi/pulumi/sdk/v3 v3.282.0
 	github.com/sourcegraph/conc v0.3.0
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
@@ -89,7 +89,7 @@ require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
 	github.com/kevinburke/ssh_config v1.6.0 // indirect
-	github.com/klauspost/compress v1.20.2 // indirect
+	github.com/klauspost/compress v1.20.3 // indirect
 	github.com/lucasb-eyer/go-colorful v1.4.1 // indirect
 	github.com/mattn/go-colorable v0.1.14 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
@@ -117,7 +117,7 @@ require (
 	github.com/pkg/term v1.1.0 // indirect
 	github.com/pulumi/appdash v0.0.0-20231130102222-75f619a67231 // indirect
 	github.com/pulumi/inflector v0.2.1 // indirect
-	github.com/pulumi/pulumi-cloud-sdk/go v1.20261211.0 // indirect
+	github.com/pulumi/pulumi-cloud-sdk/go v1.20261221.0 // indirect
 	github.com/pulumi/pulumi-terraform-bridge/v3 v3.145.0 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/rogpeppe/go-internal v1.14.1 // indirect
